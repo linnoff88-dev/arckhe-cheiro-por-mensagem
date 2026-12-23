@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cheiro por mensagem — mande um cheiro hoje, com cinco potes da cozinha</title>
 <meta name="description" content="Cientistas criaram um colar que solta cheiro por ordem da internet. Teste a mesma ideia hoje, com cinco potes, um celular e alguém de olhos fechados. Grátis.">
 <meta property="og:title" content="Cheiro por mensagem: teste em casa a ideia do colar que solta aroma">
-<meta property="og:description" content="Você manda a mensagem, alguém abre o pote, o nariz adivinha. Grátis no inema.club.">
-<meta property="og:image" content="https://inematds.github.io/cheiro-por-mensagem/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/cheiro-por-mensagem/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/cheiro-por-mensagem/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/cheiro-por-mensagem/guia/es/">
+<meta property="og:description" content="Você manda a mensagem, alguém abre o pote, o nariz adivinha. Grátis no arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -290,12 +291,12 @@
 .cm-balao{display:inline-block;margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 3px;padding:10px 14px;font-weight:600}
 .cm-fio{border-top:2px dashed var(--line);margin:20px 0 16px;text-align:center}.cm-fio span{display:inline-block;margin-top:6px;font-size:.88rem;color:var(--txt)}
 .cm-potes{display:flex;gap:8px;justify-content:flex-end}.cm-potes span{width:42px;height:50px;display:grid;place-items:center;border:2px solid var(--line);border-top-width:7px;border-radius:6px 6px 11px 11px;font:700 1rem "JetBrains Mono",monospace;color:var(--mut)}
-.scan .cm-potes .cm-abre{opacity:1}.scan .cm-potes .cm-abre.on{border-color:#FACC15;border-top-color:transparent;color:var(--txt);transform:translateY(-6px)}
+.scan .cm-potes .cm-abre{opacity:1}.scan .cm-potes .cm-abre.on{border-color:#6C67BD;border-top-color:transparent;color:var(--txt);transform:translateY(-6px)}
 .cm-dica{display:none}@media(max-width:820px){.cm-dica{display:block;color:var(--mut);font-size:.9rem;margin:24px 0 0}}
 .cm-resp{margin:14px 0 0;font-weight:600}.cm-msg .cm-resp{text-align:right}
-.cm-bolas{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}.cm-bolas span{height:42px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);font-weight:700;color:var(--mut)}.cm-bolas .c{background:#FACC15;color:#1a1206;border-color:#FACC15}
-.cm-comp p{display:grid;grid-template-columns:104px 1fr 60px;gap:8px;align-items:center;margin:8px 0;font-size:.88rem}.cm-comp i{display:block;height:10px;border-radius:9px;background:#FACC15}.cm-comp i.z{background:var(--mut)}.cm-comp em{font-style:normal}
-.cm-barras{display:flex;align-items:flex-end;gap:7px;height:120px;border-bottom:1px solid var(--line);margin:10px 0 14px}.cm-barras i{flex:1;background:var(--sky,#38bdf8);border-radius:4px 4px 0 0}
+.cm-bolas{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}.cm-bolas span{height:42px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);font-weight:700;color:var(--mut)}.cm-bolas .c{background:#6C67BD;color:#0a0a14;border-color:#6C67BD}
+.cm-comp p{display:grid;grid-template-columns:104px 1fr 60px;gap:8px;align-items:center;margin:8px 0;font-size:.88rem}.cm-comp i{display:block;height:10px;border-radius:9px;background:#6C67BD}.cm-comp i.z{background:var(--mut)}.cm-comp em{font-style:normal}
+.cm-barras{display:flex;align-items:flex-end;gap:7px;height:120px;border-bottom:1px solid var(--line);margin:10px 0 14px}.cm-barras i{flex:1;background:var(--sky,#697B93);border-radius:4px 4px 0 0}
 .cm-passo{margin:0 0 10px;font-weight:600}.cm-cod{margin:0;font:700 1rem "JetBrains Mono",monospace;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px;overflow-wrap:anywhere}
 </style>
 </head>
@@ -304,9 +305,7 @@
   <span class="marca">
     <a class="logo" href="#top">👃 Cheiro por mensagem</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções"><a href="#jeitos">3 partes</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
@@ -323,7 +322,7 @@
 <figure class="f2"><img alt="Banner Cheiro por mensagem, com cinco potes de vidro e um celular" height="788" src="assets/banner.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
-<a class="btn" href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=pt&amp;ver=placar">Jogar agora</a>
+<a class="btn" href="https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/jogo/?lang=pt&amp;ver=placar">Jogar agora</a>
 <a class="btn ghost" href="#passos">Ver como funciona</a>
 </div>
 <ul class="fatos">
@@ -547,10 +546,10 @@
 <h2>Comece pelo placar, com alguém da sua casa</h2>
 <ol class="tres">
 <li><p>Separe os cinco potes e ponha um cheiro em cada um.</p></li>
-<li><p>Abra o <a href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=pt&amp;ver=placar">placar de 10 rodadas</a> no celular de quem vai abrir os potes.</p></li>
+<li><p>Abra o <a href="https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/jogo/?lang=pt&amp;ver=placar">placar de 10 rodadas</a> no celular de quem vai abrir os potes.</p></li>
 <li><p>A outra pessoa fecha os olhos. Toque em "Começar". Depois, mande uma ordem para quem está longe.</p></li>
 </ol>
-<div class="cta"><a class="btn" href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=pt&amp;ver=placar">Abrir o placar</a></div>
+<div class="cta"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/jogo/?lang=pt&amp;ver=placar">Abrir o placar</a></div>
 <h3 style="margin-top:44px">Quer adaptar o jogo? Peça para a sua IA</h3>
 <p class="mut">Opcional. Serve para mudar os cheiros da simulação, preparar uma aula ou entender o código. Funciona no Claude Code e no Codex, IAs que leem e mudam arquivos no seu computador, dentro da sua assinatura.</p>
 <div class="pedido">
@@ -559,13 +558,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
 </div>
-<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/cheiro-por-mensagem (o README, o jogo/cheiro.js e os testes). Me explique em linguagem simples o que o jogo faz e o que é só simulação. Não instale nem mude nada antes do meu sim. Depois me pergunte: para quem é o jogo (família, festa ou aula), quantas pessoas, quais comidas eu tenho em casa e se alguém tem alergia. Com as minhas respostas, monte os cinco potes, um roteiro de 20 minutos e uma folha para anotar os resultados. Se eu pedir para mudar o jogo, baixe o repositório numa pasta minha, mude só o que eu pedi, rode os testes e me mostre o resultado.</pre>
+<pre id="pedidoTxt">Leia o repositório https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem (o README, o jogo/cheiro.js e os testes). Me explique em linguagem simples o que o jogo faz e o que é só simulação. Não instale nem mude nada antes do meu sim. Depois me pergunte: para quem é o jogo (família, festa ou aula), quantas pessoas, quais comidas eu tenho em casa e se alguém tem alergia. Com as minhas respostas, monte os cinco potes, um roteiro de 20 minutos e uma folha para anotar os resultados. Se eu pedir para mudar o jogo, baixe o repositório numa pasta minha, mude só o que eu pedi, rode os testes e me mostre o resultado.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Quer só entender, sem potes?</h3><p class="mut">Abra <a href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=pt&amp;ver=dentro">Ver por dentro</a> e brinque com a simulação.</p></div>
-<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não precisa: o jogo abre no navegador. Se quiser os arquivos, o repositório é <a href="https://github.com/inematds/cheiro-por-mensagem" target="_blank" rel="noopener">github.com/inematds/cheiro-por-mensagem</a>.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/cheiro-por-mensagem/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/cheiro-por-mensagem/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Quer só entender, sem potes?</h3><p class="mut">Abra <a href="https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/jogo/?lang=pt&amp;ver=dentro">Ver por dentro</a> e brinque com a simulação.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não precisa: o jogo abre no navegador. Se quiser os arquivos, o repositório é <a href="https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-cheiro-por-mensagem</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -573,7 +572,7 @@
 <p class="kicker">Vídeos</p>
 <h2>Veja o projeto em vídeo</h2>
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
-<style>.gv{--gv-a:var(--amb,var(--fill,#FACC15));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Shorts do projeto<span class="gv-n">1</span></h3><div class="gv-g gv-s"><div class="gv-c"><button type="button" class="gv-v" data-id="lf1RJEsVHDE" aria-label="Assistir: Cientistas mandam cheiro pela internet: o colar que solta aroma no seu pescoço"><img src="https://i.ytimg.com/vi/lf1RJEsVHDE/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/lf1RJEsVHDE/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">Cientistas mandam cheiro pela internet: o colar que solta aroma no seu pescoço</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
+<style>.gv{--gv-a:var(--amb,var(--fill,#6C67BD));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Shorts do projeto<span class="gv-n">1</span></h3><div class="gv-g gv-s"><div class="gv-c"><button type="button" class="gv-v" data-id="lf1RJEsVHDE" aria-label="Assistir: Cientistas mandam cheiro pela internet: o colar que solta aroma no seu pescoço"><img src="https://i.ytimg.com/vi/lf1RJEsVHDE/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/lf1RJEsVHDE/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">Cientistas mandam cheiro pela internet: o colar que solta aroma no seu pescoço</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
 <!-- VIDEOS:FIM -->
 </div></section>
 
@@ -586,7 +585,7 @@
 <div class="numero"><b>73%</b><span>foi o acerto das pessoas no estudo do colar, com um cheiro de cada vez: café, cerveja, vinho tinto, laranja e bolo de chocolate.</span></div>
 <div class="numero"><b>71%</b><span>foi o acerto no mesmo estudo com dois cheiros juntos.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">O estudo é da Universidade Estadual de Ohio com o Laboratório Zhejiang, e o sistema se chama Scentronic. Fontes, em inglês: <a href="https://news.osu.edu/new-tech-passes-the-smell-test/" target="_blank" rel="noopener">nota da universidade, de 04/11/2026</a>, e <a href="https://www.science.org/doi/10.1126/sciadv.aee9266" target="_blank" rel="noopener">artigo na revista Science Advances</a>. O INEMA não participou do estudo.</p>
+<p class="sub" style="font-size:.93rem">O estudo é da Universidade Estadual de Ohio com o Laboratório Zhejiang, e o sistema se chama Scentronic. Fontes, em inglês: <a href="https://news.osu.edu/new-tech-passes-the-smell-test/" target="_blank" rel="noopener">nota da universidade, de 04/11/2026</a>, e <a href="https://www.science.org/doi/10.1126/sciadv.aee9266" target="_blank" rel="noopener">artigo na revista Science Advances</a>. O ARCKHÉ AI não participou do estudo.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -604,18 +603,18 @@
 
 <section class="fecho"><div class="wrap">
 <h2>Que cheiro você mandaria primeiro, e para quem?</h2>
-<p>O Cheiro por mensagem é grátis no inema.club, direto na internet.</p>
-<div class="cta"><a class="btn" href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=pt&amp;ver=placar">Jogar agora</a></div>
-<p class="tresv"><a href="https://github.com/inematds/cheiro-por-mensagem/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a><a href="https://github.com/inematds/cheiro-por-mensagem" target="_blank" rel="noopener">O kit no GitHub</a></p>
+<p>O Cheiro por mensagem é grátis no arckhe, direto na internet.</p>
+<div class="cta"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/jogo/?lang=pt&amp;ver=placar">Jogar agora</a></div>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a><a href="https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem" target="_blank" rel="noopener">O kit no GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Cheiro por mensagem · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/cheiro-por-mensagem" target="_blank" rel="noopener">GitHub</a>
+    <span>Cheiro por mensagem · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

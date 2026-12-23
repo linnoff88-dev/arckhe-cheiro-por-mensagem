@@ -1,6 +1,6 @@
 # Cheiro por mensagem
 
-[![Cheiro por mensagem: você manda a mensagem, alguém abre o pote, o nariz adivinha](guia/assets/banner.jpg)](https://inematds.github.io/cheiro-por-mensagem/guia/)
+[![Cheiro por mensagem: você manda a mensagem, alguém abre o pote, o nariz adivinha](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,8 +15,8 @@ O jogo conta os acertos e compara com o que daria só no chute. Precisa de cinco
 
 ## 📖 Guia de uso
 
-- **Jogar agora:** https://inematds.github.io/cheiro-por-mensagem/jogo/
-- **Guia completo, sem nada técnico:** https://inematds.github.io/cheiro-por-mensagem/guia/
+- **Jogar agora:** https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/jogo/
+- **Guia completo, sem nada técnico:** https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/
 - **Construir do zero:** [PLAYBOOK.md](PLAYBOOK.md)
 
 ## Para adaptar sem programar
@@ -24,7 +24,7 @@ O jogo conta os acertos e compara com o que daria só no chute. Precisa de cinco
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/cheiro-por-mensagem (o README, o jogo/cheiro.js e os testes). Me explique em linguagem simples o que o jogo faz e o que é só simulação. Não instale nem mude nada antes do meu sim. Depois me pergunte: para quem é o jogo (família, festa ou aula), quantas pessoas, quais comidas eu tenho em casa e se alguém tem alergia. Com as minhas respostas, monte os cinco potes, um roteiro de 20 minutos e uma folha para anotar os resultados. Se eu pedir para mudar o jogo, baixe o repositório numa pasta minha, mude só o que eu pedi, rode os testes e me mostre o resultado.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem (o README, o jogo/cheiro.js e os testes). Me explique em linguagem simples o que o jogo faz e o que é só simulação. Não instale nem mude nada antes do meu sim. Depois me pergunte: para quem é o jogo (família, festa ou aula), quantas pessoas, quais comidas eu tenho em casa e se alguém tem alergia. Com as minhas respostas, monte os cinco potes, um roteiro de 20 minutos e uma folha para anotar os resultados. Se eu pedir para mudar o jogo, baixe o repositório numa pasta minha, mude só o que eu pedi, rode os testes e me mostre o resultado.
 ```
 
 ## O que ele não faz
@@ -40,7 +40,7 @@ Cuidados: só comida nos potes; pergunte antes sobre alergias; nada de produto d
 Estudo da Universidade Estadual de Ohio com o Laboratório Zhejiang (sistema Scentronic): cinco cheiros de comida, cerca
 de 73% de acerto com um cheiro e 71% com dois juntos. Fontes, em inglês:
 [nota da universidade, 04/11/2026](https://news.osu.edu/new-tech-passes-the-smell-test/) e
-[artigo na Science Advances](https://www.science.org/doi/10.1126/sciadv.aee9266). O INEMA não participou do estudo.
+[artigo na Science Advances](https://www.science.org/doi/10.1126/sciadv.aee9266). O ARCKHÉ AI não participou do estudo.
 
 ---
 
@@ -49,7 +49,7 @@ de 73% de acerto com um cheiro e 71% com dois juntos. Fontes, em inglês:
 Não precisa instalar para jogar. Para rodar ou mudar na sua máquina:
 
 ```bash
-git clone https://github.com/inematds/cheiro-por-mensagem.git
+git clone https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem.git
 cd cheiro-por-mensagem
 python3 -m http.server 8000      # abra http://localhost:8000/jogo/
 node --test tests/*.test.js      # 12 testes, menos de 1 segundo
@@ -103,6 +103,6 @@ Quem faz: 🧠 você · ⚙️ o programa · 🤖 `claude -p` (não usado neste 
 
 ## Três visões
 
-- **Roadmap (entender):** o guia — https://inematds.github.io/cheiro-por-mensagem/guia/
+- **Roadmap (entender):** o guia — https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/
 - **Playbook (construir do zero):** [PLAYBOOK.md](PLAYBOOK.md)
 - **Kit (usar):** este repositório.

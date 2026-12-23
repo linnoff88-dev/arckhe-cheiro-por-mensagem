@@ -1,6 +1,6 @@
 # Olor por mensaje
 
-[![Olor por mensaje: tú mandas el mensaje, alguien abre el frasco y la nariz adivina](guia/assets/banner-es.jpg)](https://inematds.github.io/cheiro-por-mensagem/guia/es/)
+[![Olor por mensaje: tú mandas el mensaje, alguien abre el frasco y la nariz adivina](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,8 +16,8 @@ El juego cuenta los aciertos y los compara con los que obtendrías al responder 
 
 ## 📖 Guía de uso
 
-- **Jugar ahora:** https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=es
-- **Guía completa en lenguaje sencillo:** https://inematds.github.io/cheiro-por-mensagem/guia/es/
+- **Jugar ahora:** https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/jogo/?lang=es
+- **Guía completa en lenguaje sencillo:** https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/es/
 - **Construir desde cero:** [PLAYBOOK.md](PLAYBOOK.md) (en portugués)
 
 ## Para adaptar el juego sin programar
@@ -25,7 +25,7 @@ El juego cuenta los aciertos y los compara con los que obtendrías al responder 
 Abre Claude Code o Codex en una carpeta tuya y pega esto:
 
 ```text
-Lee el repositorio https://github.com/inematds/cheiro-por-mensagem (el README, jogo/cheiro.js y las pruebas). Explícame con palabras sencillas qué hace el juego y qué partes son una simulación. No instales ni cambies nada hasta que te dé permiso. Después pregúntame para quién es el juego (familia, fiesta o clase), cuántas personas van a jugar, qué alimentos tengo en casa y si alguien tiene alguna alergia. Con mis respuestas, dime qué poner en los cinco frascos y prepara un plan de 20 minutos y una hoja para anotar los resultados. Si te pido que cambies el juego, descarga el repositorio en una carpeta mía, cambia solo lo que te pedí, ejecuta las pruebas y muéstrame el resultado.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem (el README, jogo/cheiro.js y las pruebas). Explícame con palabras sencillas qué hace el juego y qué partes son una simulación. No instales ni cambies nada hasta que te dé permiso. Después pregúntame para quién es el juego (familia, fiesta o clase), cuántas personas van a jugar, qué alimentos tengo en casa y si alguien tiene alguna alergia. Con mis respuestas, dime qué poner en los cinco frascos y prepara un plan de 20 minutos y una hoja para anotar los resultados. Si te pido que cambies el juego, descarga el repositorio en una carpeta mía, cambia solo lo que te pedí, ejecuta las pruebas y muéstrame el resultado.
 ```
 
 ## Qué no hace
@@ -38,7 +38,7 @@ Para jugar, pon solo comida en los frascos y pregunta antes si alguien tiene ale
 
 ## En qué se basa
 
-La Universidad Estatal de Ohio y el Laboratorio de Zhejiang probaron cinco olores de comida con el sistema Scentronic. En el estudio hubo cerca de un 73 % de aciertos con un solo olor y un 71 % con dos olores juntos. El INEMA no participó en el estudio. Fuentes en inglés: [nota de la universidad, 04/11/2026](https://news.osu.edu/new-tech-passes-the-smell-test/) y [artículo en Science Advances](https://www.science.org/doi/10.1126/sciadv.aee9266).
+La Universidad Estatal de Ohio y el Laboratorio de Zhejiang probaron cinco olores de comida con el sistema Scentronic. En el estudio hubo cerca de un 73 % de aciertos con un solo olor y un 71 % con dos olores juntos. El ARCKHÉ AI no participó en el estudio. Fuentes en inglés: [nota de la universidad, 04/11/2026](https://news.osu.edu/new-tech-passes-the-smell-test/) y [artículo en Science Advances](https://www.science.org/doi/10.1126/sciadv.aee9266).
 
 ---
 
@@ -47,7 +47,7 @@ La Universidad Estatal de Ohio y el Laboratorio de Zhejiang probaron cinco olore
 Puedes jugar sin instalar nada. Si quieres ejecutar o modificar el juego en tu computadora, usa estos comandos:
 
 ```bash
-git clone https://github.com/inematds/cheiro-por-mensagem.git
+git clone https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem.git
 cd cheiro-por-mensagem
 python3 -m http.server 8000      # abre http://localhost:8000/jogo/?lang=es
 node --test tests/*.test.js      # 12 pruebas, menos de 1 segundo
@@ -102,6 +102,6 @@ Quién hace cada paso: 🧠 tú · ⚙️ el programa · 🤖 `claude -p` (este 
 
 ## Tres formas de usar el proyecto
 
-- **Roadmap (entender):** la guía — https://inematds.github.io/cheiro-por-mensagem/guia/es/
+- **Roadmap (entender):** la guía — https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/es/
 - **Playbook (construir desde cero):** [PLAYBOOK.md](PLAYBOOK.md)
 - **Kit (usar):** este repositorio.

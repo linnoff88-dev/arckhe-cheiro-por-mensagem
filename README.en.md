@@ -1,6 +1,6 @@
 # Smell by Message
 
-[![Smell by Message: You send a message, someone opens a jar, and someone else guesses the scent](guia/assets/banner-en.jpg)](https://inematds.github.io/cheiro-por-mensagem/guia/en/)
+[![Smell by Message: You send a message, someone opens a jar, and someone else guesses the scent](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,8 +14,8 @@ Smell by Message is a free browser game for families, friends, or classrooms. Yo
 
 ## 📖 User guide
 
-- **Play now:** https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=en
-- **Full guide in plain language:** https://inematds.github.io/cheiro-por-mensagem/guia/en/
+- **Play now:** https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/jogo/?lang=en
+- **Full guide in plain language:** https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/en/
 - **Build from scratch:** [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese)
 
 ## How to adapt it without coding
@@ -23,7 +23,7 @@ Smell by Message is a free browser game for families, friends, or classrooms. Yo
 Open Claude Code or Codex in a folder of your own and paste this:
 
 ```text
-Read the repository at https://github.com/inematds/cheiro-por-mensagem, including the README, jogo/cheiro.js, and the tests. Explain in plain language what the game does and which parts are simulated. Wait for my approval before installing or changing anything. Then ask me who the game is for (family, party, or class), how many people will play, what foods I have at home, and whether anyone has allergies. Use my answers to suggest what to put in the five jars, plan a 20-minute activity, and make a sheet for recording results. If I ask you to change the game, download the repository into a folder of my own, make only the changes I asked for, run the tests, and show me the results.
+Read the repository at https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem, including the README, jogo/cheiro.js, and the tests. Explain in plain language what the game does and which parts are simulated. Wait for my approval before installing or changing anything. Then ask me who the game is for (family, party, or class), how many people will play, what foods I have at home, and whether anyone has allergies. Use my answers to suggest what to put in the five jars, plan a 20-minute activity, and make a sheet for recording results. If I ask you to change the game, download the repository into a folder of my own, make only the changes I asked for, run the tests, and show me the results.
 ```
 
 ## What it doesn’t do
@@ -36,7 +36,7 @@ Use only food in the jars. Ask about allergies first. Keep cleaning products, me
 
 ## Based on
 
-Researchers at The Ohio State University and Zhejiang Lab tested five food scents with a system called Scentronic. People identified a single scent correctly about 73% of the time and two scents together about 71% of the time. INEMA was not involved in the study. Both sources are in English. [University announcement, November 4, 2026](https://news.osu.edu/new-tech-passes-the-smell-test/) and [Science Advances article](https://www.science.org/doi/10.1126/sciadv.aee9266).
+Researchers at The Ohio State University and Zhejiang Lab tested five food scents with a system called Scentronic. People identified a single scent correctly about 73% of the time and two scents together about 71% of the time. ARCKHÉ AI was not involved in the study. Both sources are in English. [University announcement, November 4, 2026](https://news.osu.edu/new-tech-passes-the-smell-test/) and [Science Advances article](https://www.science.org/doi/10.1126/sciadv.aee9266).
 
 ---
 
@@ -45,7 +45,7 @@ Researchers at The Ohio State University and Zhejiang Lab tested five food scent
 You can play without installing anything. To run or change the game on your computer:
 
 ```bash
-git clone https://github.com/inematds/cheiro-por-mensagem.git
+git clone https://github.com/linnoff88-dev/arckhe-cheiro-por-mensagem.git
 cd cheiro-por-mensagem
 python3 -m http.server 8000      # open http://localhost:8000/jogo/?lang=en
 node --test tests/*.test.js      # 12 tests, under 1 second
@@ -100,6 +100,6 @@ The copy button works on `https` or `localhost`. On other addresses, the game as
 
 ## Three ways to use this project
 
-- **Roadmap (understand it)** — [User guide](https://inematds.github.io/cheiro-por-mensagem/guia/en/)
+- **Roadmap (understand it)** — [User guide](https://linnoff88-dev.github.io/arckhe-cheiro-por-mensagem/guia/en/)
 - **Playbook (build it from scratch)** — [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese)
 - **Kit (use it)** — This repository.
